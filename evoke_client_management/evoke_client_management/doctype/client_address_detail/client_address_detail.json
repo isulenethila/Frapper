@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-07-31 09:23:41.927121",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "client_address_detail_section",
+  "address_type",
+  "address_line_1",
+  "address_line_2",
+  "city",
+  "postal_code",
+  "country"
+ ],
+ "fields": [
+  {
+   "fieldname": "address_type",
+   "fieldtype": "Select",
+   "label": "Address tTpe",
+   "options": "home\nwork\nPermanent\nother"
+  },
+  {
+   "fieldname": "client_address_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Client Address Detail"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address line 1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Date",
+   "label": "Address line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "default": "Sri lanka",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-31 09:37:49.666945",
+ "modified_by": "Administrator",
+ "module": "Evoke Client Management",
+ "name": "Client Address Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

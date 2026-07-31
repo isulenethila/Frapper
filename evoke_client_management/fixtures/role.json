@@ -1,0 +1,28 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-07-31 11:13:54.269589",
+  "name": "Registration Officer",
+  "restrict_to_domain": null,
+  "role_name": "Registration Officer",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-07-31 14:33:01.666750",
+  "name": "Registration Supervisor",
+  "restrict_to_domain": null,
+  "role_name": "Registration Supervisor",
+  "two_factor_auth": 0
+ }
+]
